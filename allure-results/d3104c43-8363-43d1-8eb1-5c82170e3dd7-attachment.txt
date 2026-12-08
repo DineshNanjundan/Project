@@ -1,0 +1,13 @@
+200
+{
+  bookingid: 2687,
+  booking: {
+    firstname: 'Dinesh',
+    lastname: 'N',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'Lunch'
+  }
+}
+2687

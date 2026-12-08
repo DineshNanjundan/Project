@@ -1,0 +1,11 @@
+{
+  bookingid: 2003,
+  booking: {
+    firstname: 'Playwright',
+    lastname: 'API',
+    totalprice: 111,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-01-01', checkout: '2027-01-01' },
+    additionalneeds: 'Breakfast'
+  }
+}

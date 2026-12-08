@@ -1,0 +1,21 @@
+Ticker is9ed0954a5bbde7e
+{
+  bookingid: 5276,
+  booking: {
+    firstname: 'Dinesh',
+    lastname: 'N',
+    totalprice: 500,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'lunch'
+  }
+}
+5276
+{
+  firstname: 'Dinesh',
+  lastname: 'N',
+  totalprice: 400,
+  depositpaid: false,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'Dinner'
+}

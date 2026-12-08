@@ -1,0 +1,4 @@
+npx playwright latest
+npx playwright init
+
+npm init playwright@latest

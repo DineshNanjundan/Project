@@ -1,0 +1,10 @@
+Ticker is7a012249bb033ba
+28
+{
+  firstname: 'Dinesh',
+  lastname: 'N',
+  totalprice: 400,
+  depositpaid: false,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'Dinner'
+}

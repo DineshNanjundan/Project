@@ -1,0 +1,6 @@
+GET
+https://www.amazon.in/
+GET
+https://1c5c1ecf7303.0b384439.ap-southeast-1.token.awswaf.com/1c5c1ecf7303/6ab7d267eef9/66125abca348/challenge.js
+GET
+https://1c5c1ecf7303.0b384439.ap-southeast-1.token.awswaf.com/1c5c1ecf7303/6ab7d267eef9/66125abca348/inputs?client=browser

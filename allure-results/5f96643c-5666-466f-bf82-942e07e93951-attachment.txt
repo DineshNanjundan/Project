@@ -1,0 +1,31 @@
+[
+  { name: 'Date', value: 'Sat, 31 Oct 2026 06:52:13 GMT' },
+  { name: 'Content-Type', value: 'application/json; charset=utf-8' },
+  { name: 'Transfer-Encoding', value: 'chunked' },
+  { name: 'Connection', value: 'keep-alive' },
+  { name: 'access-control-allow-credentials', value: 'true' },
+  { name: 'Cache-Control', value: 'max-age=43200' },
+  { name: 'Content-Encoding', value: 'gzip' },
+  { name: 'etag', value: 'W/"160d-1eMSsxeJRfnVLRBmYJSbCiJZ1qQ"' },
+  { name: 'expires', value: '-1' },
+  { name: 'pragma', value: 'no-cache' },
+  { name: 'vary', value: 'Origin, Accept-Encoding' },
+  { name: 'x-content-type-options', value: 'nosniff' },
+  { name: 'x-powered-by', value: 'Express' },
+  { name: 'x-ratelimit-limit', value: '3600000' },
+  { name: 'x-ratelimit-remaining', value: '3599999' },
+  { name: 'x-ratelimit-reset', value: '1790812826' },
+  { name: 'Age', value: '3216' },
+  { name: 'cf-cache-status', value: 'HIT' },
+  {
+    name: 'Nel',
+    value: '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+  },
+  {
+    name: 'Report-To',
+    value: '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=YrJnkhBEDK5MA2W8nrcomta0V%2BkaHg6DVJTQOdR5oP3MHN2mWnkBjie%2BvP6iXWF4yPKjNG0WbcynyzbdeKUyinm2Z817wlKgoQTphza1ASmfDw5d2SxvB1pMnK2p8JV6IhyKn8dk98FHius9e%2BHc"}]}'
+  },
+  { name: 'Server', value: 'cloudflare' },
+  { name: 'CF-RAY', value: 'a530bc568fdf17e9-MAA' },
+  { name: 'alt-svc', value: 'h3=":443"; ma=86400' }
+]
